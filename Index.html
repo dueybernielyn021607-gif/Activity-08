@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activity 8 – Table &amp; Media Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Activity 8</h1>
+    <p>Table &amp; Media Player</p>
+  </header>
+
+  <main>
+
+    <!-- ========== TABLE SECTION ========== -->
+    <section id="table-section">
+      <h2>Class Schedule</h2>
+      <p>Edit the rows below to match your own data.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>My Weekly Schedule</caption>
+          <thead>
+            <tr>
+              <th>Subject Code</th>
+              <th>Description</th>
+              <th>Day</th>
+              <th>Time</th>
+              <th>Room</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ITPE 122</td>
+              <td>Web Development</td>
+              <td>Monday</td>
+              <td>8:00 AM – 11:00 AM</td>
+              <td>Lab 1</td>
+            </tr>
+            <tr>
+              <td>ITC120</td>
+              <td>Programming</td>
+              <td>Tuesday</td>
+              <td>1:00 PM – 4:00 PM</td>
+              <td>Lab 2</td>
+            </tr>
+            <tr>
+              <td>STS10</td>
+              <td>Science, Technology and Society</td>
+              <td>Wednesday</td>
+              <td>9:00 AM – 10:30 AM</td>
+              <td>Room 204</td>
+            </tr>
+            <tr>
+              <td>WEB1</td>
+              <td>Web Fundamentals</td>
+              <td>Thursday</td>
+              <td>10:00 AM – 1:00 PM</td>
+              <td>Lab 1</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="5">Total subjects: 4</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- ========== MEDIA PLAYER SECTION ========== -->
+    <section id="media-section">
+      <h2>Media Player</h2>
+
+      <h3>Video</h3>
+      <video controls width="640" poster="media/poster.jpg">
+        <source src="media/video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="media/audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 – ITPE 122 Activity 8</p>
+  </footer>
+
+</body>
+</html>
